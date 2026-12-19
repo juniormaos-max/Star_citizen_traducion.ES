@@ -1,13 +1,13 @@
 # 🚀 Star Citizen — Traducción al Español (ES / EN)
 
-[![Versión](https://img.shields.io/badge/versión-5.0%20PRE--ALPHA-orange.svg)](https://github.com/juniormaos-max/Star_citizen_traducion.ES/releases)
-[![Compatible con LIVE](https://img.shields.io/badge/compatible-LIVE%20%2B%20PTU-green.svg)](https://robertsspaceindustries.com)
+[![Versión](https://img.shields.io/badge/versión-5.0%20LIVE-green.svg)](https://github.com/juniormaos-max/Star_citizen_traducion.ES/releases)
+[![Compatible con LIVE](https://img.shields.io/badge/compatible-LIVE%205.0-green.svg)](https://robertsspaceindustries.com)
 [![Español España](https://img.shields.io/badge/variante-ES-red.svg)](https://github.com/juniormaos-max/Star_citizen_traducion.ES/releases)
 [![Inglés Mejorado](https://img.shields.io/badge/idioma-EN-yellow.svg)](https://github.com/juniormaos-max/Star_citizen_traducion.ES/releases)
 
 ---
 
-> ⚠️ **PRE-ALPHA 5.0 (PTU)** — Traducción preparada y revisada sobre la versión LIVE, lista para el día de lanzamiento de la 5.0. **No es la versión final**: cuando salga la LIVE oficial se publicará la revisión definitiva. La versión estable sigue siendo la 4.10.3-REV 3 para LIVE.
+> ✅ **LIVE 5.0** (build 13468618, rama `sc-alpha-5.0.0` — Alpha 5.0: New Horizons). Traducción revisada contra la extracción del LIVE oficial.
 
 ### Navegación
 
@@ -23,7 +23,7 @@ Proyecto comunitario de localización de **Star Citizen**, basado en el archivo 
 
 El proyecto utiliza un proceso propio de revisión y genera paquetes ZIP listos para instalar.
 
-> **Compatibilidad:** Star Citizen LIVE 4.10.3 (estable) y PTU 5.0 (pre-alpha).
+> **Compatibilidad:** Star Citizen LIVE 5.0 (build 13468618).
 
 ---
 
@@ -32,26 +32,20 @@ El proyecto utiliza un proceso propio de revisión y genera paquetes ZIP listos 
 
 | Variante | Idioma | Región | Ideal para |
 |----------|--------|--------|------------|
-| **ES LIVE** | Español | España | Juego completamente en español en LIVE 4.10.3 |
-| **EN LIVE** | Inglés | Internacional | Inglés con mejoras técnicas en LIVE 4.10.3 |
-| **ES PTU 5.0** | Español | España | Pre-alpha en español para el PTU 5.0 |
-| **EN PTU 5.0** | Inglés | Internacional | Pre-alpha en inglés mejorado para el PTU 5.0 |
+| **ES LIVE 5.0** | Español | España | Juego completamente en español en LIVE 5.0 |
+| **EN LIVE 5.0** | Inglés | Internacional | Inglés con mejoras técnicas en LIVE 5.0 |
 
 | Versión | Claves | [BP] | Rep | Blueprints potenciales | Estadísticas |
 |---------|--------|------|-----|------------------------|--------------|
-| LIVE ES | 94.477 | 390 | 1.106 | 404 | 701 |
-| LIVE EN | 94.477 | 380 | 994 | 357 | 586 |
-| PTU 5.0 ES | 98.138 | 363 | 1.116 | 396 | 960 |
-| PTU 5.0 EN | 98.138 | 357 | 1.105 | 395 | 953 |
+| LIVE 5.0 ES | 98.151 | 363 | 1.116 | 396 | 960 |
+| LIVE 5.0 EN | 98.151 | 357 | 1.105 | 395 | 953 |
 
 ---
 
 <a id="novedades"></a>
-## 🆕 Novedades — PRE-ALPHA 5.0 (PTU)
+## 🆕 Novedades — LIVE 5.0
 
-Las 3.661 claves nuevas de la 5.0 traducidas, claves cambiadas actualizadas y claves antiguas conservadas (muchas son objetos de pago con dinero real). Reputación, blueprints y estadísticas generados desde los XML del PTU: títulos con `[BP]` y `[NNN Rep]`, descripciones con **BLUEPRINTS POTENCIALES** y reputación otorgada, y bloque de estadísticas en armas y componentes, en castellano o en inglés según la versión.
-
-La revisión 4.10.3-REV 3 de LIVE incluyó imágenes nuevas y corrigió un problema que impedía mostrar la reputación (REP) y los planos en algunas misiones.
+Las claves nuevas de la 5.0 traducidas, claves cambiadas actualizadas y claves antiguas conservadas (muchas son objetos de pago con dinero real que pueden aparecer aunque el juego ya no las referencie). También están incluidas las 13 claves nuevas del LIVE oficial: la Origin M60, sus cuatro pinturas (Agent Noir, Blueshift, Sunblur y Vireo Camo), la torreta MT8-GL y la clase de vehículo Cleaning/Limpieza, en castellano en la versión española y en inglés original en la inglesa. Reputación, blueprints y estadísticas generados desde los XML del juego: títulos con `[BP]` y `[NNN Rep]`, descripciones con **BLUEPRINTS POTENCIALES** y reputación otorgada, y bloque de estadísticas en armas y componentes, en castellano o en inglés según la versión.
 
 <p align="center">
   <img src="imagenes/minerianaveantes.png" alt="Contratos de minería antes de los cambios" width="32%">
@@ -77,11 +71,10 @@ Por eso, buscar la oración completa en el archivo no encontrará una línea id�
    C:\Program Files\Roberts Space Industries\StarCitizen\
    ```
 
-   El ZIP contiene la carpeta `LIVE/` (o `PTU/` en la pre-alpha 5.0) con:
+   El ZIP contiene la carpeta `LIVE/` con:
    - `LIVE/user.cfg` — configuración de idioma (`g_language = spanish_(spain)` o `g_language = english`)
    - `LIVE/data/Localization/spanish_(spain)/global.ini` — archivo de localización en español
    - `LIVE/data/Localization/english/global.ini` — archivo de localización en inglés mejorado
-   - En PTU, las mismas rutas dentro de `PTU/`
 
 3. **Inicia el juego** y verifica que los textos aparezcan en el idioma seleccionado.
 
@@ -140,7 +133,7 @@ Se integraron 9 archivos de mejoras generados a partir de datos DataForge extra�
 - `journal_enhancements.ini` — diario
 - `mission_rewards_enhancements.ini` — recompensas de misión y planos
 
-En la pre-alpha 5.0, reputación, blueprints y estadísticas se generan desde los 66.535 XML del PTU con generadores propios, en castellano e inglés.
+En LIVE 5.0, reputación, blueprints y estadísticas se generan desde los 66.642 XML del juego con generadores propios, en castellano e inglés.
 
 ---
 
@@ -168,7 +161,7 @@ También puedes seguir las novedades o contactar con la comunidad:
 Si encuentras textos sin traducir, errores de ortografía o problemas de instalación, [abre un issue en GitHub](https://github.com/juniormaos-max/Star_citizen_traducion.ES/issues). También puedes avisar en el [canal de Discord para reportes](https://discord.com/channels/283366132629504002/1567541287601840328).
 
 Al informar de un problema, incluye:
-- Versión del juego (LIVE/PTU)
+- Versión/build del juego
 - Variante instalada (ES / EN)
 - Captura de pantalla del error (si aplica)
 - Texto original y texto esperado
@@ -293,5 +286,5 @@ En las pruebas realizadas, estos textos no cambiaron al modificar sus entradas e
 
 ---
 
-*Última actualización: 15 de diciembre de 2026 — PRE-ALPHA 5.0 (PTU), no es la versión final hasta que salga la LIVE oficial. Estable: LIVE 4.10.3-REV 3. Proyecto de fans, sin afiliación con Cloud Imperium Games.*
+*Última actualización: 19 de diciembre de 2026 — LIVE 5.0 (build 13468618). Proyecto de fans, sin afiliación con Cloud Imperium Games.*
 
